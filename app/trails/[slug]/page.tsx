@@ -1,5 +1,7 @@
 import { getTrail , trails } from "@/lib/trails";
 import { notFound } from "next/navigation";
+
+
 import MapBox from "@/components/DynamicMap";
 
 
